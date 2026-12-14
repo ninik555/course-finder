@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Course Finder</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <main>
+        <header>
+            <h1>Course Finder</h1>
+            <p>Find the right course for you.</p>
+        </header>
+        <section class="filters">
+            <input type="text" id="searchInput" placeholder="Search courses...">
+            <select id="categorySelect">
+                <option value="">All Categories</option>
+                <option value="Programming">Programming</option>
+                <option value="Design">Design</option>
+                <option value="Marketing">Marketing</option>
+            </select>
+
+            <select id="levelSelect">
+                <option value="">All Levels</option>
+                <option value="Beginner">Beginner</option>
+                <option value="Intermediate">Intermediate</option>
+                <option value="Advanced">Advanced</option>
+            </select>
+
+            <input type="number" id="priceInput" placeholder="Maximum price">
+            <button id="resetButton">Reset</button>
+        </section>
+
+        <p id="results"></p>
+
+        <section id="coursesContainer"></section>
+        </main>
+        <script src="script.js"></script>
+    </body>
+</html>
